@@ -1,0 +1,40 @@
+{
+  "manifest_version": 1,
+  "id": "woo-product-qa",
+  "name": "Product Q&A",
+  "description": "Visitor asks a question on a product page; AI answers using only the product description and admin-curated facts. No hallucinated specs.",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "isolation": "iframe",
+  "display": {
+    "modes": [
+      "block"
+    ],
+    "default": "block"
+  },
+  "permissions": {
+    "read": [
+      "commerce",
+      "ai",
+      "user"
+    ],
+    "write": []
+  },
+  "commerce": {
+    "providers": [
+      "woocommerce"
+    ],
+    "endpoints": [
+      "products"
+    ]
+  },
+  "ai": {
+    "max_tool_calls": 0,
+    "timeout_seconds": 20
+  },
+  "runtime": {
+    "sandbox": "strict",
+    "external_origins": []
+  },
+  "bundleDefaults": {}
+}
